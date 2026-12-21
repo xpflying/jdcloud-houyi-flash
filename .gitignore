@@ -12,6 +12,8 @@ payload*.json
 .ssh-key*
 *.pem
 askpass.sh
+.askpass.secret
+.admin-password
 .session*
 *sessionid*
 
